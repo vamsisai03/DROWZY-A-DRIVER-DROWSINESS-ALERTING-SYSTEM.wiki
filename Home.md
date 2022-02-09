@@ -1,8 +1,14 @@
 # GAS DETECTING ALARM SYSTEM WITH MESSAGE ALERTS 
+## Introduction
+* Most of the fire accidents in India occur due to gas leaks.
+* Gas leakage accidents occur because of not sensing the gas leaks in time.
+* A gas leak may occur in absence of humans but no one would be aware of the gas leak and hence fire accident may occur.
+* Sensing a gas leak in absence of humans and sending a warning message to the people’s mobile number would be a better solution for this problem.
 ## Problem Statement
 * Gas leaks couldn’t be sensed in absence of humans which may lead to fire accidents.
 * There is a risk of loss of many lives.
 * An industrial gas leak can effect even the surrounding atmosphere.
+<br><br><img src="https://github.com/vamsisai03/GAS-DETECTING-ALARM-SYSTEM/blob/main/images/image1.jpg" width="400px" height="200px"><br>
 ## Proposed Solution
 * Our project would be a solution for this issue.
 * We will try to develop a product which would sense gas leaks and would send an alert message to the registered mobile number so that necessary action could be taken in order to avoid accident.
