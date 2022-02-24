@@ -22,7 +22,7 @@
 * This project basically involves a spectacles with eye sensor embedded in it which would be helpful for detecting the eye blink using which we can also detect the activities like the Drowsiness of the driver while driving.
 * It works based on the technology of Infrared LED. It contains an Infrared transmitter and Receiver LED which is used to detect the eye blink.
 * After the eye blink is detected then an alert sound will be produced to alert the drive and co-passengers.
-Materials Required:
+* Materials Required:
 * Arduino Nano
 * Eyeblink Sensor
 * RF Transceiver Module
