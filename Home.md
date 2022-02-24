@@ -1,4 +1,4 @@
-# GAS DETECTING ALARM SYSTEM WITH MESSAGE ALERTS 
+# DROWZY - A DRIVER DROWSINESS ALERTING SYSTEM
 ## Introduction
 * Road accidents became a matter of concern due to the huge increase in traffic.
 * The primary cause of accidents is due to the drowsiness of drivers in the night time.
