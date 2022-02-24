@@ -1,35 +1,38 @@
 # GAS DETECTING ALARM SYSTEM WITH MESSAGE ALERTS 
 ## Introduction
-* Most of the fire accidents in India occur due to gas leaks.
-* Gas leakage accidents occur because of not sensing the gas leaks in time.
-* A gas leak may occur in absence of humans but no one would be aware of the gas leak and hence fire accident may occur.
-* Sensing a gas leak in absence of humans and sending a warning message to the people’s mobile number would be a better solution for this problem.
+* Road accidents became a matter of concern due to the huge increase in traffic.
+* The primary cause of accidents is due to the drowsiness of drivers in the night time.
+* Drowsiness is one of the reasons for accidents on highways.
+* The only solution to this problem is detecting the drowsiness and alerting the driver.
 ## Problem Statement
-* Gas leaks couldn’t be sensed in absence of humans which may lead to fire accidents.
-* There is a risk of loss of many lives.
-* An industrial gas leak can effect even the surrounding atmosphere.
-<br><br><img src="https://github.com/vamsisai03/GAS-DETECTING-ALARM-SYSTEM/blob/main/images/image1.jpg" width="400px" height="200px"><br>
+* Sometimes the driver might be feeling sleepy while driving and other co-passengers might not notice that.
+* The driver might feel sleepy even then he thinks he isn’t
+* Many vehicles nowadays doesn’t have this primary safety feature which prevents from most of the accidents.
 ## Proposed Solution
-* Our project would be a solution for this issue.
-* We will try to develop a product which would sense gas leaks and would send an alert message to the registered mobile number so that necessary action could be taken in order to avoid accident.
-* Our product would work 24/7 with the help of constant power supply.
+* Drowzy solves this issue by detecting the drowsiness of the driver which a human or co-passenger couldn’t detect.
+* There are many ways to detect the drowsiness of the driver, one is by vehicle behavior and another is by driver’s graphic information.
+* Drowzy uses driver’s graphic information to detect the drowsiness of the driver. It uses driver’s live video feed to detect the drowsiness i.e. eye blinking of the driver.
 ## Uniqueness of this project
-* This device on sensing the gas leak will produce a buzzer alarm sound and in addition to this it also sends an alert message to the registered mobile number regarding the gas leak.
-* This feature is not provided in most of the gas leak detectors nowadays.
-* This device functions constantly 24/7 with the help of power supply.
-* It sends the alert message to the user until user notices the message. 
+* Many safety features do exist which works on vehicle behavior to prevent accidents but our project focuses on driver behavior to prevent accidents.
+* It intimates the driver even before the accident occurs so that necessary actions like drive can rest for sometime by stopping the vehicle etc. can be taken to prevent accidents.
+* This kind of safety feature isn’t available in most of the vehicles and this exist only in high model vehicles and only in few countries.
 ## Implementation
 * We will first plan to design the circuit in tinkercad software which is a virtual simulation software.
-* Once we are ready with circuit design we will then try to implement the designed circuit using the hardware components.
-* Hardware components we are planning to use:
-*  * Arduino Uno R3
-*  * MQ2 Gas Sensor
-*  * Piezo Buzzer
-*  * GSM Module
-*  * Small Breadboard
-*  * LCD Screen
-*  * Resistors and LED bulbs
-*  * Electrical wires
+* Once we are ready with circuit design we will then try to implement the designed circuit using the hardware components
+* This project basically involves a spectacles with eye sensor embedded in it which would be helpful for detecting the eye blink using which we can also detect the activities like the Drowsiness of the driver while driving.
+* It works based on the technology of Infrared LED. It contains an Infrared transmitter and Receiver LED which is used to detect the eye blink.
+* After the eye blink is detected then an alert sound will be produced to alert the drive and co-passengers.
+Materials Required:
+* Arduino Nano
+* Eyeblink Sensor
+* RF Transceiver Module
+* HD12E & HD12D IC
+* Buzzer
+* 9V Battery
+* 12V DC power supply
+
+
+
 
 
 
