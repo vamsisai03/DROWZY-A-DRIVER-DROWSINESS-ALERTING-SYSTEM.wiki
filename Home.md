@@ -16,20 +16,7 @@
 * Many safety features do exist which works on vehicle behavior to prevent accidents but our project focuses on driver behavior to prevent accidents.
 * It intimates the driver even before the accident occurs so that necessary actions like drive can rest for sometime by stopping the vehicle etc. can be taken to prevent accidents.
 * This kind of safety feature isn’t available in most of the vehicles and this exist only in high model vehicles and only in few countries.
-## Implementation
-* We will first plan to design the circuit in tinkercad software which is a virtual simulation software.
-* Once we are ready with circuit design we will then try to implement the designed circuit using the hardware components
-* This project basically involves a spectacles with eye sensor embedded in it which would be helpful for detecting the eye blink using which we can also detect the activities like the Drowsiness of the driver while driving.
-* It works based on the technology of Infrared LED. It contains an Infrared transmitter and Receiver LED which is used to detect the eye blink.
-* After the eye blink is detected then an alert sound will be produced to alert the drive and co-passengers.
-* Materials Required:
-* Arduino Nano
-* Eyeblink Sensor
-* RF Transceiver Module
-* HD12E & HD12D IC
-* Buzzer
-* 9V Battery
-* 12V DC power supply
+
 
 
 
