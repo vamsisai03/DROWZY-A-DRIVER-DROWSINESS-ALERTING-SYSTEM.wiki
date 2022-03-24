@@ -32,6 +32,7 @@
 * Normalized feature value = (Feature value – Mean of feature values of first three frames)/Standard deviation of feature values of first three frames
 
 
+![image style="display: inline-block; margin: 0 auto; max-width: 300px"](https://user-images.githubusercontent.com/61691355/159857913-33c9d555-00e8-4918-b9a4-dacd561c800c.png)
 
 
 
