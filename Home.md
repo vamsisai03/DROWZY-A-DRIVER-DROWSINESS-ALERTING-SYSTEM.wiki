@@ -22,7 +22,10 @@
 * Camera
 * We can calculate the drowsiness of the driver by calculating the Eye Aspect ratio and Mouth Aspect Ratio.
 * Eye Aspect Ratio is the ratio of the length of the eyes to the width of the eyes. 
-![image](https://user-images.githubusercontent.com/61691355/159855822-01c2c8c3-2de8-4c7c-b319-490e5188379b.png)
+EAR = 
+![image](https://user-images.githubusercontent.com/61691355/159856034-aafa38db-a588-4869-9ed0-972ef35d64bb.png)
+
+
 
 
 
