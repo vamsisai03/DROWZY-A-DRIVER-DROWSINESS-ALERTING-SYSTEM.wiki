@@ -22,7 +22,7 @@
 * Camera
 * We can calculate the drowsiness of the driver by calculating the Eye Aspect ratio and Mouth Aspect Ratio.
 * Eye Aspect Ratio is the ratio of the length of the eyes to the width of the eyes. 
-<img src="/images/image.png" alt="Alt text" title="Optional title">
+<img src="https://github.com/vamsisai03/DROWZY-A-DRIVER-DROWSINESS-ALERTING-SYSTEM/blob/main/images/image.png" alt="Alt text" title="Optional title">
 * Mouth Aspect Ratio measures the ratio of the length of the mouth to the width of the mouth.
 * We will be using Haar Cascade classifier for detecting the face.
 * For each individual there will be different EAR and MAR values.
@@ -32,7 +32,7 @@
 * Normalized feature value = (Feature value – Mean of feature values of first three frames)/Standard deviation of feature values of first three frames
 
 
-![image style="display: inline-block; margin: 0 auto; max-width: 100px"](https://user-images.githubusercontent.com/61691355/159857913-33c9d555-00e8-4918-b9a4-dacd561c800c.png)
+
 
 
 
