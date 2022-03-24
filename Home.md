@@ -19,7 +19,12 @@
 ## Implementation
 * Materials Required:
 * Raspberry pi 1
-** Camera
+* Camera
+* We can calculate the drowsiness of the driver by calculating the Eye Aspect ratio and Mouth Aspect Ratio.
+* Eye Aspect Ratio is the ratio of the length of the eyes to the width of the eyes. 
+![image](https://user-images.githubusercontent.com/61691355/159855822-01c2c8c3-2de8-4c7c-b319-490e5188379b.png)
+
+
 
 
 
