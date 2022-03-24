@@ -16,6 +16,12 @@
 * Many safety features do exist which works on vehicle behavior to prevent accidents but our project focuses on driver behavior to prevent accidents.
 * It intimates the driver even before the accident occurs so that necessary actions like drive can rest for sometime by stopping the vehicle etc. can be taken to prevent accidents.
 * This kind of safety feature isn’t available in most of the vehicles and this exist only in high model vehicles and only in few countries.
+## Implementation
+* Materials Required:
+* Raspberry pi 1
+** Camera
+
+
 
 
 
