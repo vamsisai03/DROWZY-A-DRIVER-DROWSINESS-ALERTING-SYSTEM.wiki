@@ -29,6 +29,28 @@
 * We will calculate the values for each feature in the first three frames of the video.
 * The mean and standard deviation of each feature for these three frames were calculated and used to normalize each feature individually for each participant.
 * Normalized feature value = (Feature value – Mean of feature values of first three frames)/Standard deviation of feature values of first three frames
+## Working of project
+* We first start by assigning the threshold values for EAR and MAR.
+* EAR threshold value assigned is 0.3.
+* EAR threshold frames assigned is 30 frames. 
+* If a person keeps his eye closed for more than 30 frames in the video, then we can conclude that he is drowsy.
+* MAR threshold value is 20.
+* Now we use detector that detects the face from the camera video.
+* Then we use predictor that will help in recognizing eyes, mouth from the face detected.
+* We will then start collecting frames from video and converting each frame to grayscale format.
+* From the grayscale image we then detect the face with the help of detector variable.
+* For the face detected we then detect the eye, mouth etc. using predictor variable and store them in a shape variable
+* We then pass the shape variable to a function for detecting the eyes and calculating the EAR value for every frame obtained.
+* Next we pass the shape variable to a function for detecting the mouth and calculating the MAR value for every frame obtained.
+* After detecting the eyes and mouth we then draw contours or boundaries along the eyes and mouth and display them in the output video.
+* If EAR value for 30 frames is less than the threshold value then a warning sound and a warning message is displayed.
+* If MAR value is higher than the threshold value for any frame then a warning sound and a warning message is displayed.
+* For a warning sound we use a tool called espeak which helps in converting the text into sound format.
+
+
+
+
+
 
 
 
